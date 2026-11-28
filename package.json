@@ -1,0 +1,10 @@
+{
+  "name": "loan-flow",
+  "version": "1.0.0",
+  "description": "Loan application workflow: amortization, eligibility rules and an audited status machine",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
